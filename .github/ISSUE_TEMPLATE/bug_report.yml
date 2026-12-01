@@ -1,0 +1,58 @@
+name: Bug report
+description: Something on circuitscope.co.uk isn't working as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! Please **don't include passwords, email addresses or other personal details** — this page is public.
+        Found a security problem? Please use the [contact page](https://circuitscope.co.uk/contact) instead.
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: Copy the address from your browser.
+      placeholder: https://circuitscope.co.uk/…
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: |
+        1. I went to …
+        2. I clicked …
+        3. I expected … but …
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Computer
+        - Phone
+        - Tablet
+        - The installed CircuitScope app
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: e.g. Chrome on Windows, Safari on iPhone
+  - type: dropdown
+    id: signed-in
+    attributes:
+      label: Were you signed in?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag pictures in here if they help. Please blank out anyone's personal details.

@@ -1,0 +1,37 @@
+name: Suggest an idea
+description: A new feature, tool, or a way to make something better.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the site?
+      options:
+        - Boards and board viewer
+        - Components and parts
+        - Error codes and troubleshooting
+        - Guides
+        - Controller tester
+        - Console error readers (UART)
+        - Repair flip finder
+        - Forums and chat
+        - Donor parts
+        - My account and profile
+        - Something new
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would it help you do?
+      description: Tell us what you're trying to do and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you'd like it to work. Mock-ups and screenshots are welcome.
+    validations:
+      required: true

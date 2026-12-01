@@ -1,0 +1,52 @@
+name: Flip finder read a listing wrong
+description: The repair flip finder got a listing's device, fault, quantity or price wrong.
+title: "[Flip finder] "
+labels: ["flip finder"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports help the flip finder read listings better for everyone. Thank you!
+  - type: input
+    id: listing
+    attributes:
+      label: Listing title
+      description: Copy the listing's title exactly as it appears.
+      placeholder: e.g. 10 X JOBLOT Sony PS5 DualSense Wireless Controller FOR PARTS
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the listing (optional)
+      placeholder: https://www.ebay.co.uk/itm/…
+  - type: input
+    id: search
+    attributes:
+      label: What you searched for
+      placeholder: e.g. DualSense, eBay UK, job lots only
+  - type: checkboxes
+    id: wrong
+    attributes:
+      label: What was wrong?
+      options:
+        - label: It's not the device I searched for (or it's an accessory, box or part)
+        - label: Wrong model (e.g. Disc vs Digital, Switch vs Switch Lite)
+        - label: Wrong fault
+        - label: Wrong number of items (job lot)
+        - label: Wrong price or profit
+        - label: A warning that shouldn't be there, or one that's missing
+  - type: textarea
+    id: details
+    attributes:
+      label: What it said, and what it should have said
+      placeholder: |
+        It said: Job lot / number not stated
+        It should be: Job lot of 10
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag a screenshot of the listing card in here if you can.

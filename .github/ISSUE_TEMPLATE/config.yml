@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a repair question
+    url: https://circuitscope.co.uk/forums
+    about: Repair questions get the best answers from the community in the forums.
+  - name: Report a security problem (privately)
+    url: https://circuitscope.co.uk/contact
+    about: Please don't post security problems in public issues — use the contact page.
+  - name: Contact CircuitScope
+    url: https://circuitscope.co.uk/contact
+    about: Account help and anything else.
