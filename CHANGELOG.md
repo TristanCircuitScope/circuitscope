@@ -2,6 +2,42 @@
 
 Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk), newest first.
 
+## December 2026
+
+### New tool: part identifier
+- **Not sure what a part is?** Add up to 3 photos and draw a box round it. CircuitScope reads its markings — even
+  laser-etched chip codes, with the optional "deep read" — and works out what it can.
+- **Decodes** SMD resistor codes (including 1% EIA-96 codes), capacitor and tantalum codes, electrolytic capacitor
+  ratings, glass fuse ratings, common diode, Zener, transistor and regulator families, and Samsung, SK hynix and
+  Micron RAM part numbers (type, size and speed).
+- **Resistor colour bands:** drag a line along a resistor for a first guess at its bands, corrected for warm or
+  cool lighting, then check them in the band picker.
+- **Measure it:** put a ruler or coin in the photo and it matches the part's size to common packages (0805,
+  SOT-23, SOIC-8, capacitor cans, axial resistors…).
+- **Matches the parts on your board first**, then the whole database. Open it from a part in the board viewer or
+  from a reading in the photo repair log.
+- **Learns from the community:** members can add marking codes and confirm what a part was, which teaches the
+  look-alike check over time. Everything is checked by a moderator.
+- It all runs in your browser. Nothing is sent to an AI service.
+
+### Photo repair log
+- A simpler repair session from your own photos: snap the board or the area you're working on, tap where you
+  measured and log the reading — voltage, diode mode, resistance, continuity and more — with an optional expected
+  value that turns the marker green, amber or red.
+- **Markers your way:** a pin, or a square or circle drawn round the part, in the colour you choose.
+- Link it to a board and its parts, connect a multimeter, and **share it under the board** so others with the same
+  fault can see where you measured (checked by a moderator first). Shared repairs show on the board's page and the
+  pages of the parts you tagged.
+
+### For visitors
+- See more before you sign up: the board viewer shows the board's parts list, component pages show which pins and
+  readings there are, and the members' tools can be opened to look around — joining (free) unlocks them.
+
+### Guides and site
+- **PCB types and the parts of a board:** a new guide linked from the components page — single, double and
+  multilayer boards, HDI, flex and rigid-flex, board materials, pad finishes, vias, and what's inside common devices.
+- Faster pages: smaller icon downloads and adverts that load after the page.
+
 ## November 2026
 
 ### Board viewer: repair sessions
