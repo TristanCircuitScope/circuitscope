@@ -4,6 +4,72 @@ Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk)
 
 ## December 2026
 
+### Free for everyone — sign in only to save
+- **No account needed** for the boardview viewer, part identifier, photo repair log and all the console error
+  readers. Registering (free) is only needed to save your work; until then it stays in your browser.
+- **Board and part pages are fully public**, including schematics, pinouts, expected readings and datasheets.
+
+### New tools
+- **Fault finders** — pick a fault and answer a few questions to reach the likely cause, the parts to check and the
+  right tool. 11 so far: PS5 won't turn on and no picture, PS4 blue light, PS3 yellow light, Xbox Series and Xbox
+  One won't turn on, Xbox 360 red ring, Switch won't turn on, Switch dock shows nothing on the TV, controller drift
+  and laptop won't power on. Opened from a board, the parts it names link to that board's parts. "Was this right?"
+  helps us improve them.
+- **Meter reading checker** — pick a board and part, type your readings (diode mode, voltage, resistance, OL) and
+  see which are normal, a little off, shorted or open, with advice. Members can add readings from a working board.
+- **Model number lookup** — type the model number, or take a photo of the label, to see exactly which console it
+  is (year, region, disc or digital…), where to find the label, and which boards match. Board search understands
+  model numbers too.
+- **NOR / NAND dump checker** — checks a PS3 NOR or NAND, PS4 NOR, Xbox 360 NAND or PC BIOS dump for blank areas,
+  stuck bits, byte-swapping, a doubled chip size and missing sections, and compares two or three reads. It runs in
+  your browser: nothing is uploaded and nothing is decrypted.
+- **Boardview viewer for your own files** — open your own BRD, KiCad, Eagle, Altium, PADS, GenCAD, IPC-2581 or
+  EasyEDA file (and more) in the board viewer. Nothing is kept on the site. Add your own notes and readings, run a
+  repair session on it, and save it all as a package to open again later.
+- **USB microscope viewer** — zoom, pan, freeze, sharpen, grid and crosshair, measure in millimetres against a known
+  part size, and take snapshots.
+- **Quick testers** — screen (dead pixels, backlight bleed, banding, ghosting), keyboard (rollover and key chatter),
+  touch screen, and speakers and microphone.
+- **Electronics calculators** — Ohm's law, voltage divider, LED resistor, resistor power, battery run time, PCB
+  trace width, wire voltage drop and the nearest standard resistor value. Type values the way they're printed
+  (4k7, 2.2M, 4R7).
+
+### Board viewer
+- **Follow the path** from a net through resistors, coils, fuses and diodes to the nets beyond.
+- **Compare parts** to see the nets they share, and highlight ground and not-connected pins.
+- **Tracks, vias and copper areas** from design files, on each layer. Tap a track to pick its net.
+- **More file formats:** IPC-2581, EasyEDA Standard and Pro, and BoardViewer BVR.
+- **Tools beside the board:** open a fault finder, the meter reading checker, the microscope, the part identifier
+  or a calculator in a floating panel over the board, or pop it out into its own window. Their results go into
+  one repair job and its report.
+
+### Console error readers
+- **Wiring diagrams** for every reader: which adapter pin goes to which pad.
+- **Clearer steps:** wire it up, pick the console, then connect — and the page checks the console is answering.
+- **Results most serious first**, with harmless codes marked, the latest error flagged, and codes we don't know yet
+  shown as "not identified yet" with a way to tell us what you found.
+- **Copy or download** the codes as a text report. On the PlayStation readers, "Clear error log" only unlocks once
+  the codes are copied, downloaded or saved, so nothing gets lost.
+- On a phone or a browser that can't use serial adapters, the page says so and lets you send yourself the link.
+
+### Controller tester
+- DualSense and DualShock 4: firmware and hardware versions, and a speaker and microphone test for the DualSense.
+
+### Finding your way
+- **Tools page** grouped into Find the fault, Identify, Test a device, Workbench, and Buy and sell, with a search box.
+- **"Tools for this board"** on every board page, a back-to-the-board link in each tool, related tools at the
+  bottom of each tool, and your recently used tools.
+- Tools and fault finders in the site search, and **Ctrl+K** (⌘K on a Mac) to search from anywhere.
+
+### Free open-hardware boards
+- Eight open-source boards with full board views: the Nintendo 64 motherboard (main chips), SummerCart64, two Game
+  Boy cartridge boards, three SNES controller boards and the SparkFun RedBoard — each with its licence and a credit
+  to its makers.
+
+### Site
+- New home and About pages, and board parts lists split into pages.
+- Faster, steadier pages after moving to .NET 10, with fixes for busy moments.
+
 ### New tool: part identifier
 - **Not sure what a part is?** Add up to 3 photos and draw a box round it. CircuitScope reads its markings — even
   laser-etched chip codes, with the optional "deep read" — and works out what it can.
@@ -20,6 +86,14 @@ Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk)
   look-alike check over time. Everything is checked by a moderator.
 - It all runs in your browser. Nothing is sent to an AI service.
 
+### New: component guide
+- **Every kind of part on a board, explained:** resistors, capacitors, inductors, diodes, transistors, MOSFETs,
+  regulators, chips, memory, crystals, fuses, connectors, switches, transformers and sensors — what each does, the
+  types it comes in (with a drawing of each), how to identify it, how to test it with a multimeter and how it fails.
+- **One search over all of it**, including marking codes (104, 107C, T2AL250V…) and board topics, with filters by
+  group. Find it at Components → Component guide.
+- Every component page links to its guide, and each guide opens the part identifier with that type already picked.
+
 ### Photo repair log
 - A simpler repair session from your own photos: snap the board or the area you're working on, tap where you
   measured and log the reading — voltage, diode mode, resistance, continuity and more — with an optional expected
@@ -30,13 +104,15 @@ Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk)
   pages of the parts you tagged.
 
 ### For visitors
-- See more before you sign up: the board viewer shows the board's parts list, component pages show which pins and
-  readings there are, and the members' tools can be opened to look around — joining (free) unlocks them.
+- The members' tools that still need an account — including the repair flip finder — can be opened to look around
+  before you join (free).
 
 ### Guides and site
 - **PCB types and the parts of a board:** a new guide linked from the components page — single, double and
   multilayer boards, HDI, flex and rigid-flex, board materials, pad finishes, vias, and what's inside common devices.
 - Faster pages: smaller icon downloads and adverts that load after the page.
+- **Steadier under load:** the site uses its memory more carefully and handles bursts of visits without falling
+  over — at worst you'll see "Back in a moment" for a few seconds instead of an error.
 
 ## November 2026
 
