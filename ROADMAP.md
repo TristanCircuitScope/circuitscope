@@ -13,6 +13,20 @@ What we're thinking about next. Plans change — if something here matters to yo
   readers have been tested against simulations; reports from real consoles are very welcome, especially with the
   new step-by-step layout.
 - **Fault finders** — tell us with "Was this right?" at the end. Causes that people say were wrong get reworked first.
+- **Bench instruments on real hardware** — the multimeter, power supply, oscilloscope and flash programmer were built
+  from the makers' published protocols and tested against simulated instruments. Reports from real meters, supplies,
+  scopes and programmers (especially the CH341A and Hantek 6022) are very welcome — tell us the make and model.
+- **Live camera probe following** — works best with a bright coloured dot near the tip; tell us how it does on your
+  bench and camera.
+- **Streaming overlays and the Stream desk** — tell us which streaming apps you use them with, which instruments you
+  run together on the desk, and what you'd like them to show next.
+- **Tool guides** — if a step in a tool's guide is unclear or missing, tell us which tool and step.
+- **Multimeter function switching** — tested on simulated meters; tell us if your meter doesn't follow a function
+  button (make and model, please).
+- **Researched part details** — if a part's pinout, datasheet link or description looks wrong, tell us the board and
+  the part's label.
+- **Customer repair reports and Compare boards** — new; tell us what your customers need on a report, and which
+  revisions you'd like compared.
 - **NOR / NAND dump checker** — tested with made-up dumps. If it flags a dump you know is good (or misses a bad one),
   tell us the console and what it said.
 
@@ -31,5 +45,6 @@ What we're thinking about next. Plans change — if something here matters to yo
 ## Ideas we're weighing up
 - More boards, error codes and guides for phones and laptops.
 - Better phone camera recognition for more boards.
+- The site in other languages, picked from your browser, with a flag button to change it.
 
 Have an idea that isn't here? [Tell us](../../issues/new?template=feature_request.yml).

@@ -4,6 +4,172 @@ Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk)
 
 ## December 2026
 
+### CircuitScope OBS Repair Bench: a free Windows app for repairers
+- **[CircuitScope OBS Repair Bench](../../../circuitscope-repair-bench)** — a separate app that runs on your own PC, works offline
+  and needs no account to use. Free, and open source under the GPL version 3: download it or read the code on GitHub.
+- **Repairs kept on your PC** — customers, devices, faults, work, parts, charges, readings and photos in its own
+  database, with a folder for each repair.
+- **CircuitScope's bench tools in one place** — multimeter, power supply and amp meter, oscilloscope, controller
+  tester, console error readers, flash chip programmer, dump checker and microscope, with results saved to the open
+  repair. New in the app: **eMMC backup and write** through a USB reader.
+- **Made for OBS** — repair ticket, status bar and "be right back" overlays in your own colours, fonts and wording,
+  Twitch and YouTube chat, subscriber counters, goals and alerts in the same style, a dock inside OBS, and
+  screenshots with or without the overlays saved to the repair.
+- **Style it inside OBS** — drag the ticket, bar, logo and extras into place on a live preview, with gradients,
+  background pictures, undo and saved looks.
+- **Templates to start from** — 27 built-in looks and 8 layouts, 17 background patterns or your own, borders and glow.
+- **Easy for everyone to use** — light and dark mode, large text, high contrast, colour-blind friendly colours,
+  dyslexia-friendly lettering and spoken messages, in English, French, German, Spanish, Italian, Portuguese and Polish.
+- **CircuitScope tab** — search for the board on the bench, then open the board viewer, error codes, guides and forums
+  in a window of their own. Signing in is on the website and is optional.
+- **Customer PDF reports you design** — drag the sections into order, rename them, and set the header, colours,
+  fonts and photos.
+- Tell us how it does with your meter, scope, programmer or eMMC reader.
+- One style for the whole overlay in 1.0.0: the ticket, bar, timer, tools and chat match, every piece of text has its own size and
+  colour, your logo can have text beside it, and the timer has a reset.
+- New in 1.0.0: your own chat commands and reminders for Twitch and YouTube, viewer polls, clips, chapters and an end of stream
+  summary, photos from your phone, booking-in and return checks, thermal cameras and microscope
+  pictures side by side. It adds its own dock to OBS. Link your CircuitScope account to see what other repairers measured on the
+  same board, and to share repairs and readings. Customer details and serial numbers are never sent
+- New in 0.7.0: quotes with a record of who approved them, QR code labels, saved repairs, a repair timer, before and after photos,
+  hotkeys that also work from a Stream Deck, overlays that follow your OBS scenes, looks you can share as a file, export to a
+  spreadsheet, restoring a backup, reporting a problem and messages about new versions
+- New in 0.10.0: open pages and tools in several windows and save your own layouts, move the panels around, reports in any
+  paper size including receipt rolls, tools beside the stream preview, a box on the overlay for each tool, a home page,
+  and it connects to OBS by itself. The freezing in 0.7.0 is fixed.
+
+### Repair software, safer sign-ins and Repair Bench on the site
+- **[Repair software](https://circuitscope.co.uk/software)** — useful programs for repairs (board viewers, flash
+  programmers, serial terminals, USB drivers, logic analysers, PC diagnostics, phone tools and more), with links to
+  each maker's own site, prices and licences, plus everything CircuitScope itself is built with. Board pages show
+  **useful software for that device**, and members can suggest more.
+- **Safer sign-ins** — a phone or computer you haven't used for 40 days is signed out by itself, and every 90 days each
+  device asks you to **confirm it's you**: your password, an emailed code, your authenticator app or a backup code,
+  Google, or approving it on another device where you're signed in by picking the matching number. Account → Security
+  shows your device, and has **Sign out every other device**.
+- **[OBS Repair Bench on the site](https://circuitscope.co.uk/tools/streaming/repair-bench)** — what the app does,
+  screenshots, a walkthrough video and the download, straight from the site (with its SHA-256 so you can check it)
+  or from GitHub.
+- **Starting soon, Be right back and Away screens** — one press on the Stream desk covers the whole stream, with a
+  countdown, your logo and your own picture. Overlays can have **background pictures** of your own, too.
+- The notifications page now opens on Unread, and **All** is shown in pages of 10, 25, 50 or 100.
+
+### One search box, a report for your customer and board revisions side by side
+- **Search everything from one box** — boards, part numbers, error codes, guides and tools together, as you type
+  (press **/** or **Ctrl K** anywhere). It now works for visitors too, and on wide screens it's a search box right in
+  the header. With nothing typed it shows what you looked at recently.
+- **Carry on where you left off** — your latest repairs and the boards, parts and guides you viewed last, at the top
+  of your home page.
+- **[Customer repair report](https://circuitscope.co.uk/tools/log)** — turn a board-viewer session or photo repair log
+  into a tidy report for your customer: your business name and logo, the fault, the work done, parts replaced,
+  measurements, before-and-after photos, charges and warranty. Change any text, then print it or save it as a PDF.
+  Your business details stay in your browser — nothing you type on it is sent to the site.
+- **[Compare boards](https://circuitscope.co.uk/boards/compare)** — two or three revisions of a board side by side:
+  the parts that changed (another part number, value or size), the parts only some revisions have, and the test
+  points. There's a **Compare** button on every board page.
+- **A clearer home page** — "What's wrong with your device?" comes first (on phones it's on the first screen), the
+  feature boxes are one line each, and small grey text throughout the site is bigger and easier to read.
+
+### Thousands of parts filled in
+- Our research team went through every part on the site. Real part numbers get a description, the maker, the
+  package, the **maker's datasheet link** and, for chips, the **pin table** — checked against the maker's own
+  datasheet. Console chips without public datasheets are described from the console research community's
+  documentation, and marked with how sure we are.
+- Resistors, capacitors and inductors with a known value get their value, tolerance, voltage rating and size, plus
+  what they should read off the board (and that a capacitor shouldn't be shorted).
+- Parts whose part number doesn't match the kind of part were listed for the moderators to check rather than
+  changed.
+
+### Streaming: run it all from the website
+- The overlays and scenes in OBS stay exactly as they are; everything is **controlled from the website** — the look
+  under Account → Streaming, and your instruments, timer and "now working on" line on the
+  [Stream desk](https://circuitscope.co.uk/tools/streaming/desk). The separate OBS dock has been retired (an old dock
+  in OBS now says how to remove it).
+
+### Steadier when the hosting is slow
+- Pages, pictures, fonts and styles are kept in memory, so the site keeps answering when the server's storage is
+  slow, and a picture that can't be read in time no longer holds up the page.
+
+### Removed
+- Likes and following boards were taken off the site.
+
+### Stream desk and overlays made your own
+- **[Stream desk](https://circuitscope.co.uk/tools/streaming/desk)** — connect your multimeter, power supply and
+  oscilloscope on one page and run them while you stream: switch the meter's function, set the supply and turn its
+  output on or off, run or stop the scope, log readings (L), run the repair timer (T) and set the "now working on"
+  line. Your overlays follow everything, and **Pause** takes a tool off the stream straight away.
+- **Overlays your way:** your own logo (in the title row, beside the values or in the corner), separate sizes for the
+  titles, big numbers and other text, text left / centre / right, the title row at the top, bottom or hidden — for
+  all overlays at once, or **each overlay on its own** (its own style, colours and even its own title).
+- **Shrink to fit the OBS box:** an overlay bigger than its browser source gets smaller instead of being cut off.
+- The overlays **no longer flash** as they update, the small "circuitscope" mark is gone, and Account → Streaming
+  has a preview that stays in view (and works properly on phones).
+
+### Tools that work like apps
+- **Every tool now looks and works like software in the page:** a toolbar along the top (back to all tools, the
+  tool's name and its main buttons), a status bar showing what's connected, and a **Focus** mode that hides the rest
+  of the site so the tool fills the screen (Esc to leave).
+- **Step-by-step guides, only when you want them:** press **Guide** (or ?) for numbered steps on using that tool.
+  It's off by default and remembered for each tool, so the page stays clean once you know your way around.
+- **Console error readers look like software:** one control strip (console, connect, read) with the results and
+  the console's own output side by side underneath. The wiring diagrams and pad tables moved into the guide.
+- **Sources and credits along the bottom** of every tool, so the tool itself gets the full width. The multimeter, power supply, oscilloscope and flash programmer list the
+  open-source projects and published protocols they build on.
+- **Boardview viewer:** before a file is open the board area takes the full width; the notes about your own files
+  sit below it.
+
+### Multimeter: switch functions and pick your sounds
+- **Function buttons** — DC / AC volts, resistance, continuity, diode, capacitance, DC / AC amps, frequency and
+  temperature. Where the meter allows it (UNI-T UT61E+, SCPI bench meters) the page switches the meter itself;
+  otherwise it tells you which way to turn the dial and follows what the meter is set to.
+- **Your own sounds** for the continuity beep, the alarm, a logged reading and good / not sure / wrong readings in
+  the board viewer — 10 built in, or your own audio file (up to 30 MB and 10 seconds). Kept in your browser.
+- Clearer wording on using a multimeter as an ammeter, and the USB tester in the power supply tool.
+
+### Pages stay up when the database is busy
+- Visitors and search engines get a saved copy of board and guide pages without waiting for the database — and
+  when the database is struggling, an older copy straight away instead of "Back in a moment".
+
+### Streaming overlays page
+- **[circuitscope.co.uk/tools/streaming](https://circuitscope.co.uk/tools/streaming)** — what the overlays show,
+  live examples, how to style them and how they get into OBS. Anyone can read it; the download needs a free account.
+- The **Preview** button on your overlay links now shows the overlay on a chequered background.
+
+### Notifications
+- The notifications page shows **everything, newest first, and loads more as you scroll** — with All / Unread tabs,
+  a filter by kind, mark one or all as read, and delete one or every read one.
+
+### Your bench instruments in the browser
+- **Multimeter** — Bluetooth, USB and serial meters on screen (OWON, ZOYI / Aneng, UNI-T UT61E+ with its buttons on
+  screen, Fluke 287/289, SCPI bench meters) — or **any meter read through a camera** pointed at its display. Big
+  reading, live graph, min / max / average, hold and relative, continuity beep, alarms, and logging by hand, once the
+  reading is steady, or every few seconds.
+- **Use a phone or second computer** as the meter camera or the meter's connection: scan a QR code and its readings
+  appear on your main screen.
+- **Power supply and current draw** — Riden, Korad and SCPI supplies (Rigol, Siglent, OWON, Keysight) and FNIRSI USB
+  power meters: set the voltage and current limit, switch the output, and **capture the current a board draws as it
+  starts up**, then compare it with a working board — including known-good curves members share.
+- **Oscilloscope** — waveforms from Rigol, Siglent and Keysight scopes over USB (plus their own screenshots), a
+  Hantek 6022 run directly from the page, or a sound card for audio signals. Trigger, cursors, X-Y, a spectrum view
+  and measurements (Vpp, RMS, frequency, duty, rise time).
+- **Flash chip programmer** — read a BIOS or firmware chip with a Raspberry Pi Pico (serprog) or a CH341A, read it
+  twice and compare, check the dump, edit it in a hex editor, and write it back with erase, write and verify (only
+  the blocks that changed). Console dumps are read-only here, and nothing is ever decrypted.
+- All of them work on their own, inside the board viewer, and add their results to the repair you're working on.
+
+### Photo repair log: live camera
+- **Any camera** — webcam, USB microscope or phone — held over the board: tap where you measure, and a connected
+  meter **fills each reading in by itself** once it's steady. Plan several spots first and they fill in order.
+- **Follow the probe (beta):** put a coloured dot near the probe tip and readings are logged where you hold it.
+- The photo repair log is now a repair job too: results from the meter, scope, power supply, flash programmer and
+  other tools you open alongside it are added to the log.
+
+### Streaming overlays
+- **Show your repair on stream:** live overlays of your meter, power supply, scope, readings, repair steps, fault
+  finder step, a timer and a "now working on" line, for OBS, Streamlabs or any app with a browser source.
+- **Make them yours** — colours, fonts, size, cards / lower-third bar / text only — from your account or from a
+  dock inside OBS, and an OBS script that adds them to your scene in one click. Needs a (free) account.
+
 ### Free for everyone — sign in only to save
 - **No account needed** for the boardview viewer, part identifier, photo repair log and all the console error
   readers. Registering (free) is only needed to save your work; until then it stays in your browser.
