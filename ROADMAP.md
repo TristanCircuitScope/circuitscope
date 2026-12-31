@@ -27,6 +27,9 @@ What we're thinking about next. Plans change — if something here matters to yo
   the part's label.
 - **Customer repair reports and Compare boards** — new; tell us what your customers need on a report, and which
   revisions you'd like compared.
+- **Smart plugs, USB testers, the soldering iron and the thermal camera** — new, and tested against simulated devices.
+  Reports from real Shelly plugs (especially over Bluetooth), ATORCH and RuiDeng testers, Pinecils, DE-5000 meters and
+  thermal cameras are very welcome — tell us the make and model.
 - **NOR / NAND dump checker** — tested with made-up dumps. If it flags a dump you know is good (or misses a bad one),
   tell us the console and what it said.
 
@@ -35,8 +38,8 @@ What we're thinking about next. Plans change — if something here matters to yo
   - Real sold prices, alongside members' own sale prices, if eBay opens its sold-price data to us.
   - Live parts prices from more shops.
 - **Repair log** — share a saved repair to the forums in one click.
-- **Board viewer** — more design file formats (ODB++ and Gerber copper are next, built against real sample files),
-  and more fault rules from the community.
+- **Board viewer** — more fault rules from the community, and real ODB++ exports from KiCad 9, Altium and others to
+  test the new reader against (send us one if you can).
 - **Fault finders** — more devices (phones, laptops, handhelds) and more steps, shaped by your feedback.
 - **NOR / NAND dump checker** — Xbox 360 NAND ECC checks, and more PS4 NOR checks once they can be confirmed.
 - **Part identifier** — a shared table of marking codes for small parts (built from datasheets and members'

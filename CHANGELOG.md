@@ -4,6 +4,32 @@ Highlights of what's changed on [circuitscope.co.uk](https://circuitscope.co.uk)
 
 ## December 2026
 
+### Smart plugs, a soldering iron, a thermal camera, ODB++ and Gerber files
+- **Smart plugs on the [power supply page](https://circuitscope.co.uk/tools/power)** — the power a whole device draws
+  from the wall, from any plug in your **Home Assistant** or a **Shelly** plug over Bluetooth, and switching it off and
+  on from the page. Repair Bench adds Shelly and Tasmota plugs on your own network.
+- **Test runs** — the page switches your supply or plug off and on as many times as you like and records every start,
+  so a console that fails one start in ten shows up. Download the results as a spreadsheet.
+- **More meters** — ATORCH UD18, UD24 and J7-C USB testers, DL24 loads and AC power meters over Bluetooth, RuiDeng
+  UM24C, UM25C and UM34C USB testers, and the **DER EE DE-5000** LCR / ESR meter on the
+  [multimeter page](https://circuitscope.co.uk/tools/meter).
+- **[Soldering iron](https://circuitscope.co.uk/tools/iron)** — a Pinecil V2 over Bluetooth: tip temperature, power and
+  input voltage live and graphed, and setting the temperature from the page.
+- **[Thermal camera](https://circuitscope.co.uk/tools/thermal)** — plug in a USB thermal camera such as a Topdon TC001
+  or InfiRay P2 Pro, power the board, and find the part that gets hot first. Temperatures show for cameras that send them.
+- **More board files** — the [boardview viewer](https://circuitscope.co.uk/tools/boardview) now opens **ODB++** jobs
+  (.tgz or zipped) and **Gerber X2 / X3** files that carry part and net details.
+- **Expected readings from OpenBoardData** — load an [OpenBoardData](https://openboarddata.org) (.obdata) file in the
+  boardview viewer to see known-good diode, voltage and resistance values on each net, with your own readings marked
+  green, amber or red against them.
+- **Several boards in one device** — a console's mainboard, power supply and other boards now show together on each
+  board page, and the board viewer can switch between them.
+- **Xbox One S rail checks** — a new guide with the standby rails and the three power stages, and what to check or
+  replace when each one is missing.
+- Search engines are steered away from the thousands of near-empty part pages a boardview import makes, so they spend
+  their visits on the pages worth finding.
+- **Support CircuitScope** — a Ko-fi link on the About page and the Repair Bench page, if you'd like to help keep it free.
+
 ### CircuitScope OBS Repair Bench: a free Windows app for repairers
 - **[CircuitScope OBS Repair Bench](../../../circuitscope-repair-bench)** — a separate app that runs on your own PC, works offline
   and needs no account to use. Free, and open source under the GPL version 3: download it or read the code on GitHub.

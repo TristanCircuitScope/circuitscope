@@ -27,8 +27,9 @@ so you can go from "it doesn't turn on" to the part that needs replacing.
 Log your repairs, run your bench tools, show repair tickets on your stream and make PDF reports for customers.
 It's free and open source, works offline and needs no account.
 
-**New in 1.0.0:** one style for the whole overlay, your own chat commands and reminders, polls, clips and chapters, photos from your phone, booking-in and return checks,
-and thermal cameras. Link your CircuitScope account to share repairs and see expected readings.
+**New in 1.2.0:** smart plugs (Shelly, Tasmota, Home Assistant) with test runs that switch a device off and on and record every
+start, more USB testers and meters (ATORCH, RuiDeng, DE-5000), and a Pinecil soldering iron page. Link your CircuitScope account to
+share repairs and see expected readings.
 
 **[Get CircuitScope OBS Repair Bench](https://github.com/TristanCircuitScope/circuitscope-repair-bench)**
 
@@ -37,7 +38,7 @@ and thermal cameras. Link your CircuitScope account to share repairs and see exp
 ### 🔍 Find the board and every part on it
 - **Board database** — consoles, controllers, dev boards and more, with photos, specs and every component listed.
 - **Board viewer** — open a board's layout like a boardview tool: search parts and nets, flip sides, measure in mm, see pin numbers, tracks and vias, follow a signal through resistors and fuses, compare the nets two parts share, and view it in 3D.
-- **Boardview viewer for your own files** — open your own BRD, KiCad, Eagle, Altium, IPC-2581, EasyEDA or other board file in the same viewer. Nothing is kept on the site.
+- **Boardview viewer for your own files** — open your own BRD, KiCad, Eagle, Altium, IPC-2581, ODB++, Gerber X2 / X3, EasyEDA or other board file in the same viewer, and add known-good readings from an OpenBoardData (.obdata) file. Nothing is kept on the site.
 - **Compare boards** — two or three revisions of a board side by side: the parts that changed, the parts only some revisions have, and the test points.
 - **AR viewer** — point your phone's camera at a board and see the parts labelled on it.
 - **Community readings** — diode-mode, voltage and resistance readings on each net, confirmed by other members, plus notes pinned to the board.
@@ -75,8 +76,10 @@ a toolbar along the top, a **Guide** button that shows numbered steps when you w
 - **Controller tester** — test sticks (drift and circularity), buttons, triggers, touchpad, gyro and more for PlayStation, Xbox and Nintendo controllers, plus wheels, flight sticks, guitars and drums. DualSense firmware, speaker and microphone checks. Nothing to install.
 - **Screen, keyboard, touch and sound testers** — dead pixels, backlight bleed, key rollover and chatter, touch coverage, speakers and microphone.
 - **Electronics calculators** — Ohm's law, voltage divider, LED resistor, battery run time, trace width, wire drop and standard resistor values.
-- **Multimeter** — Bluetooth, USB or serial meters on screen, or any meter read through a camera; switch the meter between volts, resistance, continuity, diode mode, amps and more from the page (where the meter allows it); graph, alarms, continuity beep and logging (by hand, when steady, or every few seconds). Pick your own sounds, even your own short audio file. A phone can be the meter camera.
-- **Power supply and current draw** — control Riden, Korad and SCPI supplies, read FNIRSI USB power meters, and capture a board's start-up current to compare with a working one.
+- **Multimeter** — Bluetooth, USB or serial meters (including the DE-5000 LCR / ESR meter) on screen, or any meter read through a camera; switch the meter between volts, resistance, continuity, diode mode, amps and more from the page (where the meter allows it); graph, alarms, continuity beep and logging (by hand, when steady, or every few seconds). Pick your own sounds, even your own short audio file. A phone can be the meter camera.
+- **Power supply and current draw** — control Riden, Korad and SCPI supplies, read FNIRSI, ATORCH and RuiDeng USB testers, see the power from the wall through a smart plug (Home Assistant or Shelly), capture a board's start-up current to compare with a working one, and run test runs that switch the device off and on and record every start.
+- **Soldering iron** — a Pinecil V2 over Bluetooth: tip temperature, power and setting the temperature.
+- **Thermal camera** — a USB thermal camera (Topdon TC001, InfiRay P2 Pro and similar) to find the part that gets hot first.
 - **Oscilloscope** — Rigol, Siglent and Keysight scopes over USB, a Hantek 6022 run directly, or a sound card; trigger, cursors, spectrum and measurements.
 - **Flash chip programmer** — read, check, compare, edit and write SPI flash (BIOS) chips with a Raspberry Pi Pico or CH341A. Nothing is uploaded or decrypted.
 - **Photo repair log** — a quick repair session from your own photos: tap where you measured, log the reading, mark parts with pins, squares or circles, and share it under the board. With the live camera, a connected meter fills each reading in by itself.
